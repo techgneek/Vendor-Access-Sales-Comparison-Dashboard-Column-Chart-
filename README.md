@@ -1,4 +1,4 @@
-# 📊 Splunk Lab Portfolio
+# 📊 Splunk Lab - Charts and Graphs Using SPL (Splunk Query Language)
 
 This repository showcases my hands-on Splunk labs, where I worked with **SPL (Search Processing Language)** queries, different indexes, and visualizations to aggregate and analyze data.  
 
